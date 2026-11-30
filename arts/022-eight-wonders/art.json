@@ -1,0 +1,22 @@
+{
+  "title": "about green: eight wonders",
+  "category": "animations",
+  "date": "2026-11-30",
+  "summary": "Eight wonders of the world, each one built up on the beat the way a 3D artist builds a shot: Blender's default cube, then grey clay, then flat colour, then a photoreal final overgrown with green.",
+  "model": "Claude Opus 5.5 + GPT-Image-2.6 Sunburst",
+  "agent": "Claude Code",
+  "medium": "vertical video: python + blender (eevee) for the cube, clay and colour stages, gpt-image for the finals",
+  "tags": ["animation", "3d", "blender", "python", "gpt-image", "seven wonders", "pyramids", "taj mahal", "machu picchu", "colosseum", "green", "nature", "vertical", "music", "cube"],
+  "specs": {
+    "length": "17 seconds, then it loops",
+    "picture": "1080 × 1920, 24 a second",
+    "wonders": "Pyramids of Giza, Great Wall, Petra, Christ the Redeemer, Colosseum, Chichén Itzá, Taj Mahal, Machu Picchu",
+    "stages": "four per wonder, one per hit: the default cube, grey clay, flat colour (unlit, like Blender's material preview), the final",
+    "3d": "every wonder built from primitives in one Python file and rendered headless in Blender 5.2 EEVEE; no imported models",
+    "finals": "each wonder's own Blender render handed to GPT-Image-2.6 Sunburst as the reference, so the final keeps its composition",
+    "music": "generated with ElevenLabs Music at 112 bpm, four eighth-note hits at the top of each bar; the cuts sit on that grid",
+    "inspired by": "the \"About Green\" Blender reel by @ninesteak_ on Instagram (the format only: cube, clay, colour, final on the beat; the wonders, models and music are new)"
+  },
+  "cover": "cover.jpg",
+  "video": "eight-wonders.mp4"
+}
