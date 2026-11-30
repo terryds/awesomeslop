@@ -13,4 +13,4 @@ THE WONDERS, in this order: the Pyramids of Giza, the Great Wall of China, Petra
 HOW
 - Build every wonder from primitives in one Python file and render it headless in Blender (EEVEE), front-lit, each with its own camera. The clay and colour stages are the same scene with the materials swapped.
 - For each final, give the wonder's own Blender render to GPT-Image-2.6 Sunburst as the reference image and ask for a breathtaking photoreal photograph with exactly the same composition: golden-hour light, god rays, light haze, lush vivid greenery and blooming flowers, rich colour, shallow depth of field, no text or people.
-- Music: generate an instrumental with ElevenLabs Music at 112 BPM, 4/4, where every bar opens with four sharp staccato hits on eighth notes and then breathes with a soft pad. Put the cuts on that grid.
+- Music: use the reel's track, played twice. Measure its hits (they come in groups of four) and put each wonder's four stages on one group.
