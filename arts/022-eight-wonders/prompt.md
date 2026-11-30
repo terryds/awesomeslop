@@ -1,4 +1,4 @@
-Make a 17-second vertical video (1080 × 1920, 24 fps) called "about green": eight wonders of the world, each one built up on the beat the way a 3D artist builds a shot in Blender.
+Make a 17-second vertical video (1080 × 1920, 24 fps) called "about green: eight wonders": eight wonders of the world, each one built up on the beat the way a 3D artist builds a shot in Blender.
 
 THE FORMAT
 Every wonder gets one bar of music, which opens with four quick hits. On each hit the shot moves one stage further:

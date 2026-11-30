@@ -1,5 +1,5 @@
 {
-  "title": "about green",
+  "title": "about green: eight wonders",
   "category": "animations",
   "date": "2026-11-30",
   "summary": "Eight wonders of the world, each one built up on the beat the way a 3D artist builds a shot: Blender's default cube, then grey clay, then flat colour, then a photoreal final overgrown with green.",
@@ -18,5 +18,5 @@
     "inspired by": "the \"About Green\" Blender reel by @ninesteak_ on Instagram (the format only: cube, clay, colour, final on the beat; the wonders, models and music are new)"
   },
   "cover": "cover.jpg",
-  "video": "about-green.mp4"
+  "video": "eight-wonders.mp4"
 }
