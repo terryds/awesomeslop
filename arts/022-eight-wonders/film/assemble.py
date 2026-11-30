@@ -4,12 +4,8 @@ from PIL import Image
 W, H, FPS = 1080, 1920, 24
 LOOP = 8.709
 HITS = [(0.10, 0.36, 0.63, 0.89), (2.24, 2.52, 2.79, 3.05), (4.40, 4.67, 4.93, 5.20), (6.55, 6.82, 7.09, 7.36)]
-import os
-if os.environ.get("GRID"):   # a steady bar grid: bar b starts at T0 + b*BAR, four hits an eighth note apart
-    T0, BAR = map(float, os.environ["GRID"].split(","))
-    GROUPS = [tuple(T0 + b * BAR + k * BAR / 8 for k in range(4)) for b in range(8)]; END = T0 + 8 * BAR
-else:
-    GROUPS = HITS + [tuple(h + LOOP for h in g) for g in HITS]; END = 2 * LOOP
+GROUPS = HITS + [tuple(h + LOOP for h in g) for g in HITS]
+END = 2 * LOOP
 WONDERS = ["pyramids", "wall", "petra", "christ", "colosseum", "chichen", "taj", "machu"]
 REF = {"pyramids": 12, "wall": 1, "petra": 12, "christ": 12, "colosseum": 1, "chichen": 12, "taj": 1, "machu": 12}
 def cover(im):
@@ -27,7 +23,7 @@ for w in WONDERS:
                  cover(Image.open(f"stages/{w}_flat_{REF[w]:04d}.png")),
                  cover(Image.open(f"finals/{w}.png")))
 ff = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
-                       "-c:v", "libx264", "-preset", "slow", "-crf", "24", "-pix_fmt", "yuv420p", os.environ.get("OUT", "/tmp/wonders/v2_picture.mp4")], stdin=subprocess.PIPE)
+                       "-c:v", "libx264", "-preset", "slow", "-crf", "24", "-pix_fmt", "yuv420p", "/tmp/wonders/v2_picture.mp4"], stdin=subprocess.PIPE)
 n = round(END * FPS); cube_i = 0
 for f in range(n):
     t = f / FPS
