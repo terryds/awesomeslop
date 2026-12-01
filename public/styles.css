@@ -132,6 +132,12 @@ a { color: inherit; }
 .chip:hover { border-color: var(--fg); color: var(--fg); }
 .chip.is-on { background: var(--fg); border-color: var(--fg); color: #000; }
 .chip.is-on span { color: #555; }
+.more-tags { display: contents; }
+.more-tags > summary { list-style: none; cursor: pointer; }
+.more-tags > summary::-webkit-details-marker { display: none; }
+.more-tags[open] { display: block; flex-basis: 100%; }
+.more-tags[open] > .chips { margin-top: 8px; }
+.more-tags[open] .when-closed, .more-tags:not([open]) .when-open { display: none; }
 .results { margin: 4px 0 0; font-size: 13px; }
 .results b { color: var(--fg); font-weight: 500; }
 .tag-links { display: flex; flex-wrap: wrap; gap: 6px; }
