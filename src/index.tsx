@@ -67,6 +67,9 @@ const norm = (s: string) => s.toLowerCase().trim();
 const tagCounts = [...arts.flatMap((a) => a.tags.map(norm)).reduce((m, t) => m.set(t, (m.get(t) ?? 0) + 1), new Map<string, number>())].sort(
   (a, b) => b[1] - a[1] || a[0].localeCompare(b[0]),
 );
+// The home page shows the most used tags; the rest wait behind "+ N more" (a selected tag always stays in view).
+const TOP_TAGS = 12;
+
 
 // Search looks at everything a visitor might type: title, summary, tags, model, agent, medium and the prompt itself.
 function matchesSearch(art: Art, q: string) {
@@ -78,6 +81,8 @@ const SECTION_SIZE = 6; // arts shown per category on the home page before "see 
 
 app.get('/', (c) => {
   const tag = norm(c.req.query('tag') ?? '');
+  const topTags = tagCounts.slice(0, TOP_TAGS).concat(tagCounts.slice(TOP_TAGS).filter(([t]) => t === tag));
+  const moreTags = tagCounts.slice(TOP_TAGS).filter(([t]) => t !== tag);
   const q = norm(c.req.query('q') ?? '').slice(0, 100);
   const category = getCategory(c.req.query('category') ?? null);
   const filtering = Boolean(tag || q || category);
@@ -156,11 +161,27 @@ app.get('/', (c) => {
           </div>
           <div class="chips mono">
             <span class="chips-label">tag</span>
-            {tagCounts.map(([t, n]) => (
+            {topTags.map(([t, n]) => (
               <a href={link({ tag: t === tag ? '' : t })} class={t === tag ? 'chip is-on' : 'chip'}>
                 {t} <span>{n}</span>
               </a>
             ))}
+            {moreTags.length ? (
+              // the long tail folds away behind one chip; no script needed
+              <details class="more-tags">
+                <summary class="chip">
+                  <span class="when-closed">+ {moreTags.length} more</span>
+                  <span class="when-open">fewer tags</span>
+                </summary>
+                <div class="chips">
+                  {moreTags.map(([t, n]) => (
+                    <a href={link({ tag: t })} class="chip">
+                      {t} <span>{n}</span>
+                    </a>
+                  ))}
+                </div>
+              </details>
+            ) : null}
           </div>
           {filtering ? (
             <p class="mono dim results">
