@@ -1,0 +1,42 @@
+{
+  "title": "hachikō",
+  "category": "ai-video",
+  "date": "2026-12-02",
+  "summary": "A 45-second vertical history short about the Akita who waited at Shibuya Station for nearly ten years: seven hand-inked anime shots, each animated with a camera move, narrated, scored and captioned word by word.",
+  "model": "Claude Opus 5.5 + Nano Banana 2.1 + Kling v4 + ElevenLabs",
+  "agent": "Claude Code",
+  "medium": "vertical video: fal.ai image + video models, ElevenLabs voice and music, cut with ffmpeg",
+  "tags": [
+    "video",
+    "history",
+    "true story",
+    "hachiko",
+    "dog",
+    "japan",
+    "anime",
+    "ink",
+    "kling",
+    "nano banana",
+    "elevenlabs",
+    "fal",
+    "vertical",
+    "captions",
+    "narration",
+    "music"
+  ],
+  "specs": {
+    "length": "45 seconds",
+    "picture": "720 × 1280, 24 a second, with sound",
+    "shots": "7, one per line of narration: dolly back from a close-up, push-in, tracking shot, low dog's-eye view in a crowd, pull-back through a window, slow arc, crane up",
+    "characters": "two model sheets made first (Hachi with his droopy left ear, Professor Ueno), then every keyframe generated with the sheets as references so both stay the same",
+    "keyframes": "Nano Banana 2.1 edit, 9:16, 2K",
+    "animation": "Kling v4 image-to-video, 5 s per shot at 720p, camera move written into each prompt",
+    "voice": "ElevenLabs v3 (\"George\"), word timings from ElevenLabs Scribe for the captions",
+    "music": "ElevenLabs Music: solo piano, shakuhachi and soft strings",
+    "edit": "ffmpeg: shots cut on the narration, short crossfades, captions three words at a time with the spoken word in yellow, end card",
+    "facts": "puppy 1924, the professor died at work in May 1925, the statue went up in 1934 while Hachi was alive, Hachi died in March 1935",
+    "inspired by": "Zelva's animated WWII shorts on YouTube (the format only: an inked anime history short with camera moves and word-by-word captions; the story, images and sound here are new)"
+  },
+  "cover": "cover.jpg",
+  "video": "hachiko.mp4"
+}
