@@ -1,0 +1,21 @@
+{
+  "title": "lake shrine",
+  "category": "animations",
+  "date": "2026-12-04",
+  "summary": "A small mountain shrine by a lake through all four seasons, each a day and a night, drawn pixel by pixel in Python while its own code scrolls underneath.",
+  "model": "Claude Fable 5.2",
+  "agent": "Claude Code",
+  "medium": "pixel art animation, python + numpy, vertical video",
+  "tags": ["animation", "pixel art", "python", "procedural", "shrine", "torii", "lake", "seasons", "spring", "summer", "autumn", "winter", "night", "fireflies", "cozy", "vertical", "music"],
+  "specs": {
+    "length": "32 seconds, then it loops",
+    "picture": "1080 × 1920, 30 a second: the 180 × 200 pixel scene on top, the code below",
+    "seasons": "spring blossom, summer with fireflies at night, autumn leaves, winter snow; each a day and then a night",
+    "code": "one Python file, about 400 lines of numpy, about 0.04 s a frame; the editor highlights the function drawing each season's effect",
+    "assets": "none, every pixel is drawn by code",
+    "music": "generated with ElevenLabs Music: calm lo-fi chiptune with a koto-like pluck",
+    "inspired by": "the \"winter & spring\" pixel-art reel by @dwcminh.ascii on Instagram (the format only: a pixel scene drawn by Python with its code running underneath; the shrine and lake are new)"
+  },
+  "cover": "cover.jpg",
+  "video": "lake-shrine.mp4"
+}
