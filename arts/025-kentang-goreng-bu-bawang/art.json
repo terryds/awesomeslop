@@ -1,0 +1,39 @@
+{
+  "title": "kentang goreng bu bawang",
+  "category": "ai-video",
+  "date": "2026-12-05",
+  "summary": "A 33-second Indonesian food soap opera in Pixar-style 3D: a shallot wife, a potato husband, a tipped wok of hot oil, and the french fries business that follows. The characters speak their own lines.",
+  "model": "Claude Fable 5.2 + Nano Banana 2 + Veo 3.1",
+  "agent": "Claude Code",
+  "medium": "vertical video: fal.ai image + video models (Veo voices), cut and subtitled with ffmpeg",
+  "tags": [
+    "video",
+    "veo",
+    "nano banana",
+    "fal",
+    "food drama",
+    "pixar style",
+    "3d",
+    "indonesian",
+    "comedy",
+    "dialogue",
+    "subtitles",
+    "vertical",
+    "first-last frame"
+  ],
+  "specs": {
+    "length": "33 seconds",
+    "picture": "720 × 1280, 24 a second, with sound",
+    "language": "Bahasa Indonesia, spoken by the characters (Veo generates the voices with the video), yellow subtitles",
+    "shots": "4 clips and one still: the kitchen accident (8 s), the crying scene (8 s), the night market (6 s), a slow zoom on the fries tower (still image), the office (6 s), then BERSAMBUNG",
+    "characters": "model sheets first (Bu Bawang, Pak Kentang, Dik Kentang, the in-laws), then every keyframe generated with the sheets as references",
+    "images": "Nano Banana 2 on fal, 1K",
+    "talking clips": "Veo 3.1 Lite image-to-video, dialogue written into the prompt",
+    "the transformation": "full Veo 3.1 with a first frame and a last frame and a second-by-second prompt; it failed three times on Lite first",
+    "checks": "every clip checked as a frame sheet and transcribed with ElevenLabs Scribe before the edit; the transcript also times the subtitles",
+    "cost": "about $8 at fal's listed prices, failed attempts included; about $5 for what is in the final cut",
+    "inspired by": "@cherry.timun's popcorn video on TikTok (the format and story engine: accident, 'he's delicious', business, the stock runs out; the characters, lines and images are new)"
+  },
+  "cover": "cover.jpg",
+  "video": "kentang-goreng-bu-bawang.mp4"
+}
