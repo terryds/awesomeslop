@@ -1,0 +1,65 @@
+{
+ "title": "Budi dan Rice Cooker",
+ "slug": "budi-rice-cooker",
+ "aspect": "9:16",
+ "language": "id",
+ "voice": "Brian",
+ "setting": "A tiny desert island in a vast tropical ocean",
+ "music": "Light playful storytelling background music, pizzicato strings, soft marimba and ukulele, curious and slightly comedic, warm hopeful ending",
+ "characters": [
+  {
+   "id": "budi",
+   "name": "Budi",
+   "description": "Budi the stickman: a perfectly round white head with a thick black outline, two small black dot eyes, thick expressive black eyebrows and a tiny line mouth; a body, arms and legs made of thin black lines; wearing a red knitted beanie and a small yellow scarf. No nose, no ears, no hair.",
+   "sheet": "Show him three times, full body: standing neutral, shocked with arms up, and happy while hugging a small white electric rice cooker with a shiny silver metal lid, a black handle and a dangling power cord.",
+   "keep": "same round white head, dot eyes, thick eyebrows, red beanie, small yellow scarf, thin black line limbs"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "characters": [
+    "budi"
+   ],
+   "image": "A tiny sandy desert island with a single palm tree in the middle of a vast ocean at golden sunset, broken wooden planks floating nearby. Budi sits on the sand looking stunned, hugging a small white electric rice cooker with a shiny silver metal lid, a black handle and a dangling power cord. Wide shot, character centred in the lower half.",
+   "motion": "Gentle waves roll onto the sand, palm leaves sway in the wind. The stickman slowly looks left, then right, then down at the rice cooker in his arms and blinks. Slow push-in.",
+   "line": "Budi terdampar di pulau kosong. Barang yang selamat cuma satu: rice cooker."
+  },
+  {
+   "id": "s2",
+   "characters": [
+    "budi"
+   ],
+   "image": "Same tiny island at bright midday. Budi stands in front of the palm tree trunk holding the power plug of the rice cooker's cord up toward the trunk, eyebrows raised in confusion; the rice cooker sits on the sand beside him. Medium shot.",
+   "motion": "The stickman pokes the plug against the palm tree trunk twice, nothing happens, then his arms drop and his shoulders slump in disappointment. A crab walks past on the sand. Static camera.",
+   "line": "Hari pertama, dia sadar satu masalah. Di pulau ini, nggak ada colokan."
+  },
+  {
+   "id": "s3",
+   "characters": [
+    "budi"
+   ],
+   "image": "Same tiny island under dark rain clouds with rain falling. The open metal inner pot of the rice cooker sits on the sand filling with rainwater. Budi stands beside it holding the shiny silver lid up like a mirror, looking determined. Medium-wide shot.",
+   "motion": "Rain falls and splashes into the metal pot, ripples in the water. The stickman tilts the shiny lid in his hands and a bright glint of light flashes off it. Slow push-in.",
+   "line": "Hari ketiga, dia mulai kreatif. Pancinya dipakai nampung air hujan. Tutupnya yang mengkilap, buat kirim sinyal ke kapal."
+  },
+  {
+   "id": "s4",
+   "characters": [
+    "budi"
+   ],
+   "image": "Same tiny island at clear sunrise. Seen from behind, Budi stands at the shore holding the shiny silver lid high above his head, a bright star-like sun reflection flashing on it; far away on the horizon is a large cargo ship. Wide shot.",
+   "motion": "The stickman jumps up and down waving the flashing lid above his head. The distant ship slowly turns toward the island and a puff of steam rises from its horn. Waves roll in.",
+   "line": "Hari ketujuh, sebuah kapal melihat kilauan itu."
+  },
+  {
+   "id": "s5",
+   "characters": [
+    "budi"
+   ],
+   "image": "On the deck of a cargo ship at warm sunset, the tiny island far behind on the sea. Budi sits wrapped in a grey blanket, smiling with happy curved eyes, hugging a small white electric rice cooker with a shiny silver metal lid, a black handle and a dangling power cord tightly. Medium shot.",
+   "motion": "The stickman hugs the rice cooker a little tighter and gently pats its lid, smiling with closed happy eyes. The ship rocks very gently and the island drifts away behind. His small scarf stays tucked under the blanket. Slow push-in.",
+   "line": "Budi selamat. Kadang yang nyelamatin kamu bukan barangnya, tapi cara kamu memakainya."
+  }
+ ]
+}

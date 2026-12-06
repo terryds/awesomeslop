@@ -1,0 +1,38 @@
+{
+  "title": "budi dan rice cooker",
+  "category": "ai-video",
+  "date": "2026-12-06",
+  "summary": "A 32-second narrated stickman story in Bahasa Indonesia: Budi is stranded on an empty island with one thing, a rice cooker, and no socket to plug it into.",
+  "model": "Claude Fable 5.2 + Nano Banana 2 + Veo 3.1 Lite + ElevenLabs",
+  "agent": "Claude Code",
+  "medium": "vertical video: fal.ai image, video, voice and music models, cut and captioned with ffmpeg",
+  "tags": [
+    "video",
+    "veo",
+    "nano banana",
+    "elevenlabs",
+    "fal",
+    "stickman",
+    "storytelling",
+    "narrated",
+    "indonesian",
+    "comedy",
+    "captions",
+    "vertical"
+  ],
+  "specs": {
+    "length": "32 seconds",
+    "picture": "720 × 1280, 24 a second, with sound",
+    "language": "Bahasa Indonesia narration (ElevenLabs v3, voice Brian), captions up to three words at a time with the spoken word in yellow",
+    "shots": "5, one per narration line: stranded (6 s), no socket (6 s), rain and the lid (8 s), the ship (4 s), saved (8 s)",
+    "character": "one model sheet first (a stickman with a red beanie and a yellow scarf), then every keyframe generated with the sheet as a reference",
+    "images": "Nano Banana 2 on fal, 1K, six in total",
+    "clips": "Veo 3.1 Lite image-to-video, no audio, each bought at the length its narration line needs",
+    "music": "ElevenLabs Music: pizzicato strings, marimba and ukulele",
+    "attempts": "four clips on the first try; the last shot twice (the scarf grew across the whole frame)",
+    "cost": "about $2.50 at fal's listed prices, plus $0.40 for the second take of the last shot",
+    "inspired by": "the narrated stickman story videos on Threads and Reels (the format only; the character, story and pictures are new)"
+  },
+  "cover": "cover.jpg",
+  "video": "budi-dan-rice-cooker.mp4"
+}
