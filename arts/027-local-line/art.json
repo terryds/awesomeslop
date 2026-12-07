@@ -1,0 +1,22 @@
+{
+  "title": "local line",
+  "category": "animations",
+  "date": "2026-12-07",
+  "summary": "A little diesel railcar crossing a green arch bridge in a mountain gorge, seen at an angle from the near bank, through all four seasons, each a day and a night, drawn pixel by pixel in Python while its own code scrolls underneath.",
+  "model": "Claude Fable 5.2 + GPT Image 2.6 + ElevenLabs",
+  "agent": "Claude Code",
+  "medium": "pixel art animation, python + numpy, vertical video",
+  "tags": ["animation", "pixel art", "python", "procedural", "train", "railway", "bridge", "river", "station", "japan", "seasons", "spring", "summer", "autumn", "winter", "night", "fireflies", "cozy", "vertical", "music"],
+  "specs": {
+    "length": "32 seconds, then it loops",
+    "picture": "1080 × 1920, 30 a second: the 180 × 200 pixel scene on top, the code below",
+    "seasons": "winter snow, spring blossom, summer mist with fireflies at night, autumn maples; each a day and then a night, the train crossing once in each",
+    "code": "one Python file, about 700 lines of numpy, about 0.03 s a frame; the editor highlights the function drawing each season's effect",
+    "reference": "the autumn day follows a reference image generated with GPT Image 2.6; Claude Fable 5.2 rebuilt it in code and derived the other seasons and the nights from it",
+    "assets": "none in the film, every pixel is drawn by code",
+    "music": "generated with ElevenLabs Music: a gentle, wistful solo piano piece",
+    "inspired by": "the \"winter & spring\" pixel-art reel by @dwcminh.ascii on Instagram (the format only: a pixel scene drawn by Python with its code running underneath; the gorge and the train are new)"
+  },
+  "cover": "cover.jpg",
+  "video": "local-line.mp4"
+}
