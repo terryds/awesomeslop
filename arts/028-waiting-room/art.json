@@ -1,0 +1,21 @@
+{
+  "title": "waiting room",
+  "category": "animations",
+  "date": "2026-12-07",
+  "summary": "One day in the waiting room of a small country station, with a stove, a lantern and a cat asleep in the sun: a tiny 3D renderer in Python moves a real sun past the windows, so the mullion shadows slide across the waxed floor, the evening train's headlight sweeps through, and the code scrolls underneath.",
+  "model": "Claude Fable 5.2 + GPT Image 2.6 + ElevenLabs",
+  "agent": "Claude Code",
+  "medium": "3D rendered animation, python + numpy, dot-matrix finish, vertical video",
+  "tags": ["animation", "3d", "ray casting", "python", "numpy", "procedural", "light", "shadows", "sun", "station", "waiting room", "train", "railway", "japan", "cat", "stove", "lantern", "night", "dot matrix", "cozy", "vertical", "music"],
+  "specs": {
+    "length": "32 seconds, then it loops",
+    "picture": "1080 × 1920, 30 a second: the 270 × 300 scene on top as 4-pixel dots, the code below",
+    "the day": "dawn, a low sun crossing from the south-east round to the west windows, sunset, the evening train, lamps, moonlight, dawn again",
+    "light": "Lambert shading from a moving sun, shadows through the window mullions and behind the furniture, bounce light off the floor, the windows mirrored in the waxed boards, sky light, corner occlusion, sunbeams and dust motes; at night a paper lantern, two green enamel pendants, the stove's fire, a vending machine, a platform lamp and the moon",
+    "code": "one Python file, about 1000 lines of numpy: some 240 boxes, cylinders and ellipsoids, one fixed camera, about 0.16 s a frame after a one-time bake of about two minutes",
+    "assets": "none in the film, every pixel is computed; one reference image (GPT Image 2.6, an edit of our own earlier frame) was used to look at, not to show",
+    "music": "generated with ElevenLabs Music: gentle solo piano with a soft ticking-clock feel"
+  },
+  "cover": "cover.jpg",
+  "video": "waiting-room.mp4"
+}
