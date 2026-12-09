@@ -1,0 +1,21 @@
+{
+  "title": "christmas eve",
+  "category": "animations",
+  "date": "2026-12-09",
+  "summary": "A living room on Christmas Eve that starts in the dark: one spark runs along the string of fairy lights and the bulbs come on with the notes of a music box playing \"We Wish You a Merry Christmas\", until the star lights, the fire roars and the cat by the hearth sleeps through all of it. A tiny 3D renderer in Python draws the room, the same code synthesizes the music, and it all scrolls underneath.",
+  "model": "Claude Fable 5.2",
+  "agent": "Claude Code",
+  "medium": "3D rendered animation, python + numpy, synthesized music box, dot-matrix finish, vertical video",
+  "tags": ["animation", "3d", "ray casting", "python", "numpy", "procedural", "christmas", "christmas eve", "fairy lights", "christmas tree", "fireplace", "cat", "snow", "living room", "music box", "synthesized music", "carol", "light", "night", "dot matrix", "cozy", "vertical", "music", "loop"],
+  "specs": {
+    "length": "30 seconds, then it loops: the last bulb goes out into the same darkness the spark starts from",
+    "picture": "1080 × 1920, 30 a second: the 270 × 300 scene on top as 4-pixel dots, the code below",
+    "the evening": "darkness, the spark on the garland and up the tree (one verse), the star, the fire, a warm room with snow outside (one chorus) while the cat sleeps on the rug, breathing slowly, one ear flicking when a log pops, then the bulbs go out with the last phrase as the box runs down",
+    "light": "88 fairy-light bulbs, each a small light of its own colour; the spark, carrying its own pool of light; three candles, the star, a fire of two flickering lights with its shine in the floor boards, a reading lamp out of frame, a street lamp and the night outside; shadows and corner occlusion worked out once, the cat cast again every frame",
+    "music": "\"We Wish You a Merry Christmas\" (traditional, public domain), synthesized in numpy: every note a plucked comb tine with bright partials that die at once, a little room bloom, a low tine on each downbeat, the fire crackling underneath. No samples, no API",
+    "code": "two Python files, about 1400 lines of numpy: livingroom.py (some 300 boxes, cylinders, ellipsoids and cones, one fixed camera, about 0.15 s a frame after a one-minute bake) and music.py; the picture reads the score from music.py, so the bulbs light on the notes you hear",
+    "assets": "none: every pixel and every sample is computed"
+  },
+  "cover": "cover.jpg",
+  "video": "christmas-eve.mp4"
+}
