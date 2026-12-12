@@ -1,0 +1,22 @@
+{
+  "title": "night train",
+  "category": "animations",
+  "date": "2026-12-12",
+  "summary": "A window seat in a small local train on a snowy Christmas Eve. The wheels over the rail joints are the drum, and a music box plays \"Silent Night\" over them: a pole passes the window on every downbeat, the houses of a village light up on the notes, a level crossing flashes red on each ding of its bell, and as the tempo slows the train slows with it and a town with a big lit tree comes round the bend. On the last phrase the bulbs round the window frame come on, one a note. A tiny 3D renderer in Python draws it, the same code synthesizes every sound, and it all scrolls underneath.",
+  "model": "Claude Fable 5.2",
+  "agent": "Claude Code",
+  "medium": "3D rendered animation, python + numpy, synthesized music box and train, dot-matrix finish, vertical video",
+  "tags": ["animation", "3d", "ray casting", "python", "numpy", "procedural", "christmas", "christmas eve", "train", "window seat", "pov", "snow", "night", "parallax", "level crossing", "village", "christmas tree", "fairy lights", "music box", "silent night", "carol", "synthesized music", "dot matrix", "cozy", "vertical", "music", "loop"],
+  "specs": {
+    "length": "30 seconds, then it loops: the train runs into a tunnel at the end and out of the same tunnel at the beginning",
+    "picture": "1080 × 1920, 30 a second: the 270 × 300 scene on top as 4-pixel dots, the code below",
+    "the journey": "out of the tunnel into dark snowy fields (four bars), a village whose houses light on the notes of the tune (four bars), a level crossing with its bell and red lamps (four bars), the train slowing round a bend onto an embankment (four bars), a town lit for Christmas with a big tree in its square (four bars), the string of bulbs round the window lighting one a note (the last phrase), the tunnel",
+    "sync": "the picture takes its clock from the music: one telegraph pole a bar and one fence post a beat pass the middle of the window on the wheels' ta-dum, a house or a far window lights on each note of the melody through the village (17 of them), the crossing's two lamps take turns on the 18 dings of the bell, the train's speed falls from 61 to 11 km/h as the beat stretches from 0.33 to 0.46 s, and the 28 bulbs come on with the 28 notes of the last phrase",
+    "light": "about 140 lamps outside that light the snow (street lamps, house windows, headlights, the crossing's red), 1250 small bulbs on eaves, on the big tree and on strings across the square, the light of the train's own windows sliding over the trackside, a low moon, 28 bulbs round the window frame; the cabin is cast once, the land outside again every frame, each ray at its own instant inside the shutter",
+    "music": "\"Silent Night\" (Franz Gruber, 1818, public domain) in C, synthesized in numpy: a music box of plucked comb tines, the wheels as a knock and a click on every beat, a crossing bell tuned to C, a held chord far off under the town, the hum of the car, wind and the roar of the tunnel. No samples, no API; peaks at −3 dB",
+    "code": "two Python files, about 1650 lines of numpy: nighttrain.py (some 70 solids in the cabin and 1050 outside, one fixed camera, about 6 s a frame) and music.py; the picture reads beats, notes and speed from music.py",
+    "assets": "none: every pixel and every sample is computed"
+  },
+  "cover": "cover.jpg",
+  "video": "night-train.mp4"
+}
