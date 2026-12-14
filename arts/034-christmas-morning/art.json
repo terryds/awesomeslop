@@ -1,0 +1,22 @@
+{
+  "title": "christmas morning",
+  "category": "animations",
+  "date": "2026-12-14",
+  "summary": "The living room of \"christmas eve\", the morning after. Blue dawn, embers, the cat asleep; then the sun comes up and its beam crosses the floor a step to a note of the same music box, the cat wakes and bats a curl of ribbon on the beat, hops onto the armchair and watches four presents open one by one: a wooden train, a snow globe, a book, a scarf. On the last phrase the fairy lights come back on bulb by bulb, the star lights with a bell, the fire is relit, and the room eases back to dawn. A tiny 3D renderer in Python draws it, the same code plays \"We Wish You a Merry Christmas\" with sleigh bells, and it all scrolls underneath.",
+  "model": "Claude Fable 5.2",
+  "agent": "Claude Code",
+  "medium": "3D rendered animation, python + numpy, synthesized music box with bells, dot-matrix finish, vertical video",
+  "tags": ["animation", "3d", "ray casting", "python", "numpy", "procedural", "christmas", "christmas morning", "sunbeam", "sunlight", "cat", "presents", "gifts", "christmas tree", "fairy lights", "fireplace", "snow", "living room", "music box", "sleigh bells", "glockenspiel", "synthesized music", "carol", "music sync", "light", "dot matrix", "cozy", "vertical", "music", "loop", "sequel"],
+  "specs": {
+    "length": "30 seconds, then it loops: the lights go out, the day fades, and the room melts back into the blue dawn it starts from",
+    "picture": "1080 × 1920, 30 a second: the 270 × 300 scene on top as 4-pixel dots, the code below",
+    "the morning": "blue dawn with embers in the grate and the cat asleep; the sunbeam crossing the floor on the 17 notes of the first four bars; the cat waking, sitting up, four swipes at the ribbon on four beats, a jump onto the armchair; four presents opening on every other downbeat of the chorus (train, snow globe, book, scarf); 88 bulbs on the notes of the last phrase, the star on its last note, the fire relit; the box running down alone",
+    "sync": "the picture takes its clock from the score: every event is a note or a beat looked up in music.py. Measured in the finished file, the sunbeam's steps, the swipes, the bows and the star all land within a frame or two of their sounds",
+    "light": "the sun as a real moving light: its patch on the floor with the window bars' shadows, the shadows of the chair, the cat and the presents, the beam in the air and 520 specks of dust that show only where they cross it; the sky through the glass, warm light bounced up off the sunlit floor; then 88 bulbs, three candles, the star, a fire of two flickering lights and a reading lamp, as on christmas eve",
+    "music": "\"We Wish You a Merry Christmas\" (traditional, public domain), synthesized in numpy at 158 beats a minute: the same plucked comb tines as christmas eve, joined by a glockenspiel an octave above, a celesta in broken chords, sleigh bells on the beat and a bell with a run of bars for the star. No samples, no API; peaks at −3 dB, nothing clipped, the end folded into the beginning",
+    "code": "two Python files, about 1950 lines of numpy: morning.py (the room of christmas eve, some 340 solids baked once; the cat, the ribbon, the paper and the toys cast again every frame, about a second and a half a frame) and music.py; the picture reads every time from music.py",
+    "assets": "none: every pixel and every sample is computed"
+  },
+  "cover": "cover.jpg",
+  "video": "christmas-morning.mp4"
+}
