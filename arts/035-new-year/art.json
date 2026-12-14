@@ -1,0 +1,24 @@
+{
+  "title": "new year",
+  "category": "animations",
+  "date": "2026-12-14",
+  "summary": "A drone light show on New Year's Eve, drawn entirely in letters: 700 drones, one character each, hold the words \"MIDNIGHT IN 10s\" over black water from the first frame, swirl into a turning globe while a music box plays \"Auld Lang Syne\", count down from ten, a number on every beat, burst outward at midnight and come back together as \"2027\" with fireworks on both sides, then flow back into the words. Each drone is handed its spot by an optimal assignment, the same Python synthesizes the music and keeps the time, and the code scrolls underneath.",
+  "model": "Claude Fable 5.2",
+  "agent": "Claude Code",
+  "medium": "ASCII art animation, python + numpy, synthesized music, vertical video",
+  "tags": ["animation", "ascii", "ascii art", "text art", "python", "numpy", "procedural", "new year", "new year's eve", "2027", "drone show", "drones", "light show", "fireworks", "countdown", "auld lang syne", "music box", "synthesized music", "music sync", "optimal assignment", "simulation", "water", "reflection", "night", "vertical", "music", "loop"],
+  "specs": {
+    "length": "16.5 seconds, then it loops: the year flows straight back into the words of the first frame (a re-cut of a first version of 30.4 seconds, which had a resting grid, a Christmas tree, a train and a cat before the countdown)",
+    "picture": "1080 × 1920, 30 a second: a grid of 135 × 100 characters on top (each 8 × 12 pixels), the code below",
+    "the show": "the words \"MIDNIGHT IN 10s\" from the first frame, a slowly turning globe, the numbers ten to one inside a dial that loses an arc with each, the burst at midnight, \"2027\" with fifteen shells around it, back to the words",
+    "drones": "700 points in 3D seen by one fixed camera, one character each from the family . · • o * @ with a soft core and halo, a colour of its own, and three sixtieths of a second of tail in | / - \\ while it flies",
+    "flight": "between two pictures every drone gets the point that makes the whole flock fly the least total squared distance (an optimal assignment, scipy or a Hungarian of our own); least-jerk easing, slightly staggered departures, paths that bow the same way round, lights dimmed on long flights, and pairs that come too close pushed apart sixty times a second",
+    "sync": "the picture takes its clock from the score: 36 beats of 0.458 s. The words stand on the first frame, the globe is complete on beat 5 (2.3 s), the \"10\" on beat 9 (4.1 s), each number on its own beat with a tick and a drum, midnight on beat 19 (8.7 s), \"2027\" on beat 25 (11.5 s) with three shells at once, the words again on beat 35, and each shell opens on its own boom. Measured in the finished file: every tick on its beat, every number complete within one frame of it, the globe, the \"10\", the year and the words complete two to four frames before their beats, every boom within 3 ms of its beat; the last frame matches the first",
+    "water": "a damped 2D wave equation on a 270 × 72 grid, stirred by gusts that repeat every loop and run for a whole loop before the first frame; every light is mirrored in it, squeezed flat and broken into slivers by the ripples",
+    "music": "\"Auld Lang Syne\" (traditional, public domain), in F, synthesized in numpy: a music box of plucked tines over a soft pad for the first line; a climbing scale, a wooden tick, a soft drum and a rising hiss for the countdown; at midnight a big drum, a cymbal wash, a bass and a bowed voice singing the last line of the chorus with the box an octave above, and a thump and crack for every shell. No samples, no API; peaks at −3 dB, nothing clipped, the tail folded into the start",
+    "code": "two Python files, about 1130 lines of numpy: drones.py (the show controller, the formations, the fireworks, the water, the characters; about 0.6 s a frame) and music.py (the score, the instruments and the clock)",
+    "assets": "none: every character and every sample is computed"
+  },
+  "cover": "cover.jpg",
+  "video": "new-year.mp4"
+}
