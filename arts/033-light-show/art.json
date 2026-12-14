@@ -1,0 +1,22 @@
+{
+  "title": "light show",
+  "category": "animations",
+  "date": "2026-12-14",
+  "summary": "A house across a snowy street, wired up as a Christmas light show and dancing to a rockabilly \"Jingle Bells\" that the same code plays. A guitar alone chases the roofline on, bulb by bulb; then the band comes in and every string of lights follows one player: the tree pulses on the kick, the windows flash on the snare, two reindeer take turns on the bass, the candy canes swap on the hi-hat, the arches ripple on the sleigh bells. The neighbours' porch lights flick on at the cymbal, the snowman swings his arms, and on the last chord everything is on and the star on the roof bursts. Then dark, and again. A tiny 3D renderer in Python draws it, and the code scrolls underneath.",
+  "model": "Claude Fable 5.2",
+  "agent": "Claude Code",
+  "medium": "3D rendered animation, python + numpy, synthesized rockabilly trio, dot-matrix finish, vertical video",
+  "tags": ["animation", "3d", "ray casting", "python", "numpy", "procedural", "christmas", "christmas lights", "light show", "house", "snow", "night", "snowman", "reindeer", "candy canes", "christmas tree", "star", "jingle bells", "carol", "rockabilly", "guitar", "synthesized music", "music sync", "dot matrix", "vertical", "music", "loop"],
+  "specs": {
+    "length": "30 seconds, then it loops: the last chord is cut off dead, the lights go out with it, and the dark street is the opening",
+    "picture": "1080 × 1920, 30 a second: the 270 × 300 scene on top as 4-pixel dots, the code below",
+    "the show": "two seconds of dark street, two bars of guitar alone (the roofline comes on, a stretch to a note), seven bars of the band, the neighbours' porch lights on the two cymbal hits of the eighth bar, six bars with the snowman swinging, four stops with everything on, the last chord with the star",
+    "sync": "the picture takes its clock from the score: 786 bulbs on seven strings, each listening to one player. Roofline: the guitar's 75 notes, and each of the tune's five notes has its own bulb colour. Tree: the kick. Window outlines: the snare. Reindeer: the bass, in turn. Candy canes: the hi-hat, near ones on the beat and far ones off it. Arches: the sleigh bells, one after the other down the path. Porch lights next door: the cymbal. Star: the last chord. Measured in the finished file, every light comes on within one frame of its sound",
+    "light": "786 bulbs, each one lighting the snow and the boards near it from a table worked out once, and in clumps lighting the lawn and the street with shadows; a street lamp, two porch lights, a spotlight behind the snowman, the lit rooms; the street's ice mirrors all of it; 2600 snowflakes lit by whatever is on near them",
+    "music": "\"Jingle Bells\" (James Lord Pierpont, 1857, public domain), the refrain, in A at 152 beats a minute with a shuffle, synthesized in numpy: a twangy guitar with a slapback echo, a walking upright bass, kick, snare on the backbeat, hi-hat, sleigh bells, a cymbal. No samples, no API; peaks at −3 dB",
+    "code": "two Python files, about 1450 lines of numpy: lightshow.py (some 280 solids, one fixed camera, everything solid cast once, about half a second a frame) and music.py; the picture reads every note and every drum from music.py",
+    "assets": "none: every pixel and every sample is computed"
+  },
+  "cover": "cover.jpg",
+  "video": "light-show.mp4"
+}
