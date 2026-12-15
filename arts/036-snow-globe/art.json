@@ -1,0 +1,21 @@
+{
+  "title": "snow globe",
+  "category": "animations",
+  "date": "2026-12-15",
+  "summary": "A snow globe on a windowsill at night, and the first frame is already the shake: the snow bursts up, the brass key in the base turns, and a music box plays \"Shchedryk\" (\"Carol of the Bells\") while the tiny village inside lights one window on every note, then the lamp post, then the church, until the whole globe glows. The spring runs down, the windows go out, and it is shaken again. A tiny 3D renderer in Python bends every ray through the glass, the same code synthesizes the music, and it all scrolls underneath.",
+  "model": "Claude Fable 5.2",
+  "agent": "Claude Code",
+  "medium": "3D rendered animation, python + numpy, synthesized music box, dot-matrix finish, vertical video",
+  "tags": ["animation", "3d", "ray casting", "refraction", "python", "numpy", "procedural", "christmas", "snow globe", "snow", "village", "winter", "candle", "windowsill", "music box", "synthesized music", "carol of the bells", "shchedryk", "carol", "music sync", "light", "night", "dot matrix", "cozy", "vertical", "music", "loop"],
+  "specs": {
+    "length": "19 seconds, then it loops: the globe is shaken 0.15 s before the end, so the last frame runs into a first frame that is already mid-shake",
+    "picture": "1080 × 1920, 30 a second: the 270 × 300 scene on top as 4-pixel dots, the code below",
+    "the loop": "the shake (a 17° tilt, 1500 flakes thrown up), eight clicks of the key, four bars in which 12 windows, the lamp post and the church light a note at a time, four bars with a second voice while the snow settles, four bars of the bells' answer with the star lit and everything glowing, then the spring runs down and a window goes out on every note",
+    "light": "18 lights in the village (14 windows, a lamp post, the church door, its clock, a star), each lighting the snow in front of it and the flakes near it; a candle whose flame casts soft shadows and sits on the glass as an amber glint; the night through a frosted window; the glass ball reflects the room and refracts the village and the window behind",
+    "music": "\"Shchedryk\" by Mykola Leontovych (1916, public domain; known in English as \"Carol of the Bells\"), its four-note figure and high answer only, synthesized in numpy: every note a plucked comb tine with bright partials that die at once, a little room bloom, a slosh of water for the shake, the ratchet of the key, a faint room tone. No samples, no API",
+    "code": "two Python files, about 1500 lines of numpy: snowglobe.py (some 140 primitives, one fixed camera, a ball of water that bends its rays, about a second a frame) and music.py; the picture reads the score from music.py, so the windows light on the notes you hear",
+    "assets": "none: every pixel and every sample is computed"
+  },
+  "cover": "cover.jpg",
+  "video": "snow-globe.mp4"
+}
