@@ -1,0 +1,23 @@
+{
+  "title": "the castle",
+  "category": "animations",
+  "date": "2026-12-16",
+  "summary": "From the bow of a small rowing boat on a black lake, a lantern on its hook: a gothic castle on a snowy crag lights its windows wing by wing, a cluster to every note of a celesta playing the \"Coventry Carol\", and the lake gives the light back as columns of broken gold. A snowy owl comes over our shoulder and is away to it; on the last phrase the top of the keep lights and paper lanterns go up from the battlements. A tiny 3D renderer in Python draws it, the same code synthesizes every sound, and it all scrolls underneath.",
+  "model": "Claude Fable 5.2",
+  "agent": "Claude Code",
+  "medium": "3D rendered animation, python + numpy, synthesized celesta, dot-matrix finish, vertical video",
+  "tags": ["animation", "3d", "ray casting", "python", "numpy", "procedural", "castle", "gothic", "lake", "rowing boat", "lantern", "pov", "snowy owl", "owl", "sky lanterns", "reflections", "snow", "night", "winter", "christmas", "celesta", "coventry carol", "carol", "synthesized music", "dot matrix", "magical", "vertical", "music", "loop"],
+  "specs": {
+    "length": "30 seconds, then it loops: the full castle is held for three and a half seconds, the lights go down again to the few that were lit at the start, and the boat, which was let drift back while the lanterns rose, is where it began",
+    "picture": "1080 × 1920, 30 a second: the 540 × 600 scene on top as 2-pixel dots, the code below",
+    "the night": "the castle dark but for a few windows, and one bar of the left hand alone (0 s); from 2.4 s the viaduct, the great hall, the long range, the west towers, the spires, the apse and the keep light in that order, from both ends inward and upward (22 notes, 16 s); the owl comes over our shoulder on the long note in the middle (11 s) and is at the castle ten seconds later; the top of the keep lights on the last phrase (6 notes, from 19.7 s) and the lanterns go up; every window (22.9 s), held; the lights go down (26.4 s)",
+    "sync": "the picture takes its clock from the music: the castle's light is a stair with one step to each of the 28 notes of the tune, each step taken in two frames, and a tower lights together, from the ground up; measured in the finished film, the first new dots come on between 2 ms before and 45 ms after each note is heard, 19 ms on average; the owl beats its wings eight times at 2.5 a second, a push of air in the sound on each; a column of reflected light takes up to 0.9 s to run from the far shore to the boat",
+    "light": "153 windows in sight and about 450 small lamps on ledges, eaves and the viaduct, 18 lamps that throw their light on the snow and the rock below, the mist under the castle holding their glow, a dozen or so columns of reflection on the lake, 96 paper lanterns, the boat's lantern with its flame never quite steady, a low full moon",
+    "music": "\"Coventry Carol\" (England, 16th century, public domain) in G minor with its major last chord, played through once, slowly (0.48 s a beat, the last phrase broadening), after a bar of the left hand alone and with a bare fifth going up after it, synthesized in numpy: a celesta of struck steel bars, each a round tone with a bell in it and the tap of the felt, low strings holding the chords far off, water lapping at the planks, a faint wind, the owl's wings. No samples, no API; peaks at −3 dB",
+    "code": "two Python files, about 2150 lines of numpy: castle.py (some 100 solids in the boat, cast once, and 1500 across the lake, cast again every frame from wherever the boat now is, about 6 s a frame) and music.py; the picture reads the notes, the owl's wingbeats and the last phrase from music.py",
+    "reference": "the composition and the light were matched to one reference picture made with GPT Image; nothing of it is in the film, every pixel is computed",
+    "assets": "none: every pixel and every sample is computed"
+  },
+  "cover": "cover.jpg",
+  "video": "the-castle.mp4"
+}
