@@ -12,7 +12,7 @@ import drones, music
 FPS, SEC, OUT = 30, music.LOOP, sys.argv[1] if len(sys.argv) > 1 else os.path.join(HERE, "..", "new-year.mp4")
 WV, HV, TOP = 1080, 1920, 1200
 FRAMES = int(round(SEC * FPS))
-COVER = (music.ZERO + 11.2) * music.BEAT                 # "2027", shells open on both flanks and above it
+COVER = (music.ZERO + 13.6) * music.BEAT                 # "2027", shells open on both flanks and above it
 FILES = ("drones.py", "music.py")
 SRC = {f: open(os.path.join(HERE, f)).read().splitlines() for f in FILES}
 FN = {f: {} for f in FILES}
@@ -22,10 +22,11 @@ for f in FILES:
             FN[f][n.name] = (n.lineno, n.end_lineno)
 NAMES = set().union(*FN.values()) | {"np", "math", "music"}
 # what the show is doing, beat by beat: (from beat, the file, the function to watch)
-ACTS = [(0, 0, "f_hook"), (1.2, 0, "text_mask"), (2.4, 0, "assign"), (3.7, 0, "ideal"), (5, 0, "f_sphere"), (6.1, 0, "spin"),
-        (7.1, 0, "step"), (8.1, 0, "lattice"), (9, 0, "f_digit"), (11.5, 1, "tick"), (14, 1, "countdown"), (17, 0, "glide"),
-        (19, 0, "f_burst"), (20.5, 1, "boom"), (22.1, 0, "fireworks"), (23.6, 0, "fly"), (25, 0, "f_year"), (27.5, 1, "lead"),
-        (29.5, 0, "reflect"), (31.8, 0, "assign"), (33.4, 0, "stroke"), (35, 0, "f_hook")]
+ACTS = [(0, 0, "f_hook"), (1.3, 0, "text_mask"), (2.6, 0, "assign"), (4, 0, "ideal"), (5.4, 0, "f_sphere"), (6.6, 0, "spin"),
+        (7.8, 0, "step"), (9, 0, "lattice"), (10, 0, "f_digit"), (12.5, 1, "tick"), (15, 1, "countdown"), (18, 0, "glide"),
+        (20, 0, "f_burst"), (21.5, 1, "boom"), (23, 0, "fireworks"), (24.5, 0, "fly"), (26, 0, "f_year"), (29, 1, "lead"),
+        (32, 0, "shell_stars"), (34.5, 0, "reflect"), (38, 1, "shells"), (41, 0, "draw_water"), (44, 1, "music_box"),
+        (47, 0, "fireworks"), (50, 1, "band"), (53, 0, "pixels"), (55.5, 0, "assign"), (57.3, 0, "stroke"), (59, 0, "f_hook")]
 font = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf", 24)
 small = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf", 22)
 KW = set("def return for in if else elif import from as while and or not None True False continue lambda class pass try except break".split())
