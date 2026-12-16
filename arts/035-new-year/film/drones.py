@@ -243,7 +243,7 @@ def f_hook():
     F.add(p, np.where(gold, GOLD * 0.75 + 0.25, WARM), 1.0, 0.5)
 
     def live(t, P, C, B):
-        B *= 0.90 + 0.10 * np.sin(0.22 * P[:, 0] - TAU * 8 * t / music.LOOP)     # a slow shine walking across the words
+        B *= 0.90 + 0.10 * np.sin(0.22 * P[:, 0] - TAU * 15 * t / music.LOOP)     # a slow shine walking across the words
     F.live = live
     return F.done()
 
@@ -331,9 +331,9 @@ def f_year():
 # ---------------------------------------------------------------- the show
 # name, beats of flight, how the flock leaves (which drones go first), swirl. music.LAND has the beat each
 # picture is complete on; a flight starts that many beats before it
-PLAN = [("hook", 0.0, None, 0.0), ("sphere", 3.0, "up", 1.6), ("10", 2.2, "out", 0.0)]
-PLAN += [(str(n), 0.56, "hop", 0.0) for n in range(9, 0, -1)]
-PLAN += [("burst", 2.5, "burst", 0.0), ("2027", 3.3, "out", 0.0), ("hook", 3.2, "up", 0.0)]
+PLAN = [("hook", 0.0, None, 0.0), ("sphere", 2.8, "up", 1.6), ("10", 2.0, "out", 0.0)]
+PLAN += [(str(n), 0.52, "hop", 0.0) for n in range(9, 0, -1)]
+PLAN += [("burst", 2.5, "burst", 0.0), ("2027", 3.0, "out", 0.0), ("hook", 3.0, "up", 0.0)]
 
 
 SETTLE = 0.13       # a glide ends so softly that the picture is complete this much of the flight before it stops
@@ -501,10 +501,13 @@ class Show:
 
 
 # ---------------------------------------------------------------- fireworks
-# seconds after midnight, x, height of the burst, depth, size, colour, stars, kind: the score has them in beats
+# seconds after midnight, x, height of the burst, depth, size, colour, stars, kind: the score has them in beats.
+# Kind 0 is a peony, a ball of stars; 1 is glitter, its stars crackling on and off as they fall; 2 is a willow,
+# heavy slow stars that hang in the air and drip gold, each with a long tail
 SHELLS = [(b * music.BEAT, x, y, z, size, dict(gold=GOLD, rose=ROSE, ice=ICE)[col], n, kind)
           for b, x, y, z, size, col, n, kind in music.FIREWORKS]
 RISE, LIFE, DRAG, GRAV = 0.85, 2.5, 1.9, np.array([0.0, -8.0, 0.0])
+WILLOW = dict(life=3.9, drag=1.5, grav=np.array([0.0, -13.0, 0.0]), tail=14, gap=0.05)
 
 
 def shell_stars(i):
@@ -518,11 +521,11 @@ def shell_stars(i):
 STARS = [shell_stars(i) for i in range(len(SHELLS))]
 
 
-def fly(p0, v0, age):
+def fly(p0, v0, age, drag=DRAG, grav=GRAV):
     """a star under gravity and drag, in closed form: dv/dt = g - k v"""
     age = np.asarray(age, float)[..., None]
-    vt = GRAV / DRAG
-    return p0 + (v0 - vt) * (1 - np.exp(-DRAG * age)) / DRAG + vt * age
+    vt = grav / drag
+    return p0 + (v0 - vt) * (1 - np.exp(-drag * age)) / drag + vt * age
 
 
 def fireworks(ts):
@@ -531,7 +534,9 @@ def fireworks(ts):
     out = []
     for i, (t0, x, y, z, size, col, n, kind) in enumerate(SHELLS):
         age = ts - t0
-        if age < -RISE or age > LIFE:
+        willow = kind == 2
+        span, drag, grav, tail, gap = (WILLOW[k] for k in ("life", "drag", "grav", "tail", "gap")) if willow else (LIFE, DRAG, GRAV, 8, 0.04)
+        if age < -RISE or age > span:
             continue
         top = np.array([x, y + EYE, z], float)
         if age < 0:                                     # the shell climbing: a thin tail of sparks
@@ -542,24 +547,26 @@ def fireworks(ts):
                     out.append((p[None], (col * 0.6 + 0.3)[None], np.array([0.55 * (1 - j / 5)]), np.array([GI["|"] if j else GI["'"]]), j > 0))
             continue
         v0, tw = STARS[i]
-        life = LIFE * (0.72 + 0.28 * tw)
-        for j in range(8):
-            a = age - 0.04 * j
+        life = span * (0.72 + 0.28 * tw)
+        for j in range(tail):
+            a = age - gap * j
             if a <= 0:
                 continue
-            p = fly(top, v0, a)
+            p = fly(top, v0, a, drag, grav)
             k = np.clip(a / life, 0, 1)
-            lum = (1 - k) ** 0.6 * (1.0 if j == 0 else 0.62 * (1 - j / 8)) * (1.15 if age < 0.12 else 1.0)
+            lum = (1 - k) ** 0.6 * (1.0 if j == 0 else 0.62 * (1 - j / tail)) * (1.15 if age < 0.12 else 1.0)
             if kind == 1 and j == 0:                    # a glitter shell: its stars flicker as they fall
                 lum = lum * (0.45 + 0.55 * (np.sin(40 * ts + 50 * tw) > 0))
             if j == 0:
                 g = SPARK[np.clip(((1 - k) * 4.4).astype(int), 0, 3)]
             else:
-                q = fly(top, v0, a + 0.03)
+                q = fly(top, v0, a + 0.03, drag, grav)
                 ax, ay, _ = project(p)
                 bx, by, _ = project(q)
                 g = stroke(bx - ax, by - ay)
             c = col * (0.75 + 0.25 * (1 - k))[:, None] + 0.40 * ((1 - k) ** 3)[:, None]
+            if willow:                                  # its gold burns down to amber as it drips
+                c = c + (AMBER * 0.85 - c) * smooth(0.25, 1.0, k)[:, None]
             out.append((p[k < 1], c[k < 1], lum[k < 1], g[k < 1], j > 0))
     return out
 
@@ -814,7 +821,8 @@ class Sky:
 
         name = SHOW[k][0]
         left = (show.zero - t) / music.BEAT                               # the clock counts in beats: ten of them from "10"
-        s = 86400 - min(10, math.ceil(left - 1e-6)) if left > 0 else int(-left + 1e-6)   # and waits at ten to for the words
+        s = 86400 - min(10, math.ceil(left - 1e-6)) if left > 0 else int(t - show.zero + 1e-6)   # waits at ten to for the words, and
+                                                                          # runs in plain seconds once the year has turned
         stamp = "%02d:%02d:%02d" % ((s // 3600) % 24, s // 60 % 60, s % 60)
         moving = int(((np.sin(np.pi * show.e) > 0.05) & show.go).sum())
         text = "drones %d · formation %s · moving %d" % (N, name, moving)
