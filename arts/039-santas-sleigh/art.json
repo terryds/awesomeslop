@@ -1,0 +1,22 @@
+{
+  "title": "santa's sleigh",
+  "category": "animations",
+  "date": "2026-12-17",
+  "summary": "Christmas Eve from Santa's seat: mittens on the reins, nine reindeer galloping through the air ahead, the red nose of the one in front, a dark snowy town below. A music box plays \"Jingle Bells\" slowly over sleigh bells, and on fourteen notes of it a gift drops down a chimney and that house lights up, windows, tree, wreath and a burst of gold from the chimney. Then the sleigh climbs, the whole town lights on the notes of the big phrase, and the team banks over the hills toward the next dark town, which is the first frame again. A tiny 3D renderer in Python draws it, the same code synthesizes every sound, and it all scrolls underneath.",
+  "model": "Claude Fable 5.2",
+  "agent": "Claude Code",
+  "medium": "3D rendered animation, python + numpy, synthesized music box and sleigh bells, dot-matrix finish, vertical video",
+  "tags": ["animation", "3d", "ray casting", "python", "numpy", "procedural", "christmas", "christmas eve", "santa", "sleigh", "reindeer", "pov", "flying", "gifts", "chimney", "snow", "night", "village", "christmas tree", "fairy lights", "music box", "sleigh bells", "jingle bells", "carol", "synthesized music", "music sync", "dot matrix", "cozy", "vertical", "music", "loop"],
+  "specs": {
+    "length": "30 seconds, then it loops: the flight ends one valley on, coming down toward a town that is the first town again, still dark",
+    "picture": "1080 × 1920, 30 a second: the 540 × 600 scene on top as 2-pixel dots, the code below",
+    "the flight": "four beats of sleigh bells coming down toward the dark town, eight bars along the street at rooftop height (11.5 m, 43 km/h) with a gift on fourteen notes, four bars climbing to 62 m while the rest of the town lights, four bars banking left and right over the hills at up to 190 km/h and down toward the next valley",
+    "sync": "the picture takes its clock from the music: each of the fourteen gifts leaves the sleigh 1.25 s before its note and lands on it, and its house lights in the first frame after the note; the other 113 houses of the town, the tree in the square and the church light on the eleven notes of the big phrase, further out on each; the bank begins and ends on beats; the reindeer take one bound to two beats of the bells",
+    "light": "about 550 lamps in a valley that light the snow (street lamps, and the glow in front of each lit house), some 3700 small bulbs on eaves, up the big tree and on strings across the square, the lantern on the rail, the red nose lighting the snowflakes round it, the lit town glowing up under the sleigh, a low moon whose shadows are baked once into a map; the land is cast again every frame, each ray at its own instant inside the shutter",
+    "music": "\"Jingle Bells\" (James Lord Pierpont, 1857, public domain) in G at two thirds of its usual speed, synthesized in numpy: a music box of plucked comb tines, sleigh bells on every beat, a small chime an octave over the note on each gift, wind that rises with the speed, a held chord under the big phrase. No samples, no API; peaks at −3 dB",
+    "code": "two Python files, about 1950 lines of numpy: sleigh.py (some 190 solids that ride with the sleigh, nine reindeer with jointed legs, about 1700 solids in each valley, a camera that flies, about 5 s a frame) and music.py; the picture reads notes, beats and speed from music.py",
+    "assets": "none: every pixel and every sample is computed"
+  },
+  "cover": "cover.jpg",
+  "video": "santas-sleigh.mp4"
+}
