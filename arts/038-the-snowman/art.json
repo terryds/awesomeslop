@@ -1,0 +1,21 @@
+{
+  "title": "the snowman",
+  "category": "animations",
+  "date": "2026-12-17",
+  "summary": "A snowman sits above a huge dark snowfield and watches the snow fall. A music box begins \"In the Bleak Midwinter\" and the northern lights rise, one curtain on each long note, their colour washing over the valley and his woolly hat; on the top of the tune a tiny snowman comes up out of the snow beside him, leans in, and they watch together until the lights go out. A tiny 3D renderer in Python draws the land, the snowmen and the aurora, the same code synthesizes the music, and it all scrolls underneath.",
+  "model": "Claude Fable 5.2",
+  "agent": "Claude Code",
+  "medium": "3D rendered animation, python + numpy, synthesized music box, dot-matrix finish, vertical video",
+  "tags": ["animation", "3d", "ray marching", "distance fields", "python", "numpy", "procedural", "snowman", "snow", "snowfield", "aurora", "northern lights", "winter", "christmas", "night", "stars", "village", "music box", "synthesized music", "in the bleak midwinter", "carol", "music sync", "light", "dot matrix", "cozy", "vertical", "music", "loop"],
+  "specs": {
+    "length": "30 seconds, then it loops: the last curtain goes out and the little one sinks back into the snow, into the same dark field it starts from",
+    "picture": "1080 × 1920, 30 a second: the 270 × 300 scene on top as 4-pixel dots, the code below",
+    "the night": "the snowman alone in falling snow, a first green glow behind the hills, six curtains of aurora rising one on each long note, the whole sky on the top of the tune, a tiny snowman coming up out of a heap of snow on four descending notes, the two of them watching with his twig arm on its hat, then the curtains going out on the last six notes",
+    "light": "a thin moon raking in from the right, and the northern lights themselves: six sheets of light a hundred metres up, summed along every ray, whose picture then lights the snow, rims the snowmen, tints each part of the valley with the columns standing over it and lies mirrored in the river ice; twenty warm village windows two kilometres off; 2100 flakes, the near ones out of focus",
+    "music": "\"In the Bleak Midwinter\" (Gustav Holst's tune of 1906, public domain), synthesized in numpy: every note a plucked comb tine with bright partials that die at once, a little bloom of cold air, a low tine on each downbeat, the wind over the snow, and a faint pad that is as loud as the sky is bright. No samples, no API",
+    "code": "two Python files, about 1200 lines of numpy: snowman.py (a height field marched once, some 400 pines, two snowmen as distance fields, the aurora; about two seconds a frame, ten while the little one rises) and music.py; the picture reads its clock from music.py, so each curtain rises on the note you hear",
+    "assets": "none: every pixel and every sample is computed"
+  },
+  "cover": "cover.jpg",
+  "video": "the-snowman.mp4"
+}
