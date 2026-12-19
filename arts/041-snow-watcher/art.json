@@ -1,0 +1,23 @@
+{
+  "title": "snow watcher",
+  "category": "animations",
+  "date": "2026-12-19",
+  "summary": "A cat on a windowsill watching the snow fall, drawn entirely in letters on black. It starts as snow in the dark with a cat-shaped gap in it; a candle catches on the first note of Satie's \"Gymnopédie No. 1\" and shows the cat and the window. The cat follows one big flake down, taps the glass at it, a gust curls the snow off the sill and leans the flame, and the candle gutters out into the same dark it began in. The snow, the tail and the flame are simulated, the music is synthesized by the same code, and it all scrolls underneath.",
+  "model": "Claude Fable 5.2",
+  "agent": "Claude Code",
+  "medium": "ASCII art animation, python + numpy, synthesized music box, vertical video",
+  "tags": ["animation", "ascii", "ascii art", "text art", "python", "numpy", "procedural", "simulation", "cat", "window", "windowsill", "snow", "snowfall", "winter", "candle", "wind", "night", "satie", "gymnopedie", "music box", "synthesized music", "music sync", "minimal", "calm", "cozy", "vertical", "music", "loop"],
+  "specs": {
+    "length": "30 seconds, then it loops: the frame at 30.0 s is the frame at 0.0 s, pixel for pixel",
+    "picture": "1080 × 1920, 30 a second: a grid of 120 × 100 characters on top (each 9 × 12 pixels), the code below",
+    "the night": "snow in the dark, the candle catching at 1.0 s, a first gust, the cat following one big flake down and tapping the glass at it, a hard gust with spindrift curling off the sill and the flame leaning, snow piled on the sill, a calm stretch, the candle guttering out",
+    "characters": "white and cool grey on black and one warm candle; a glyph family per material (fur, wax, frost, snow by size: . , ' · + * o), direction glyphs for every edge, whisker, flake in a gust and grain of spindrift, brightness only choosing inside a family",
+    "snow": "3400 flakes with a depth each, pulled towards a wind field (a gust schedule, travelling waves of a stream function, eddies riding along the glass); near flakes that reach the sill build a drift, a height per column; a gust lifts up to 420 grains off it and rolls them round eddies; over the last four seconds every flake hands over to the snow of the next loop",
+    "cat": "a silhouette from signed distances, lit by the candle; the head eases after what the eyes follow, an ear and a paw are springs, the tail is a chain of 31 joints with a wave running down it",
+    "music": "Erik Satie, \"Gymnopédie No. 1\" (1888, public domain), twelve bars at 72 beats a minute (bars 5 to 8, then 13 to 20), synthesized in numpy: a music box with felt on its comb, the left hand's bass and chord very quiet underneath, a faint wind that rises with the gusts, snow ticking on the glass, a match, a paw. No samples, no API",
+    "code": "two Python files, about 900 lines of numpy: snow.py (about 0.1 s a frame) and music.py; the picture takes its clock from the score, so the candle catches on the first note, the paw taps when the tune comes in again and the gust arrives on the long note that ends it",
+    "assets": "none: every character and every sample is computed"
+  },
+  "cover": "cover.jpg",
+  "video": "snow-watcher.mp4"
+}
