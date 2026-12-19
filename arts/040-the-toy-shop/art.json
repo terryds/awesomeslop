@@ -1,0 +1,21 @@
+{
+  "title": "the toy shop",
+  "category": "animations",
+  "date": "2026-12-19",
+  "summary": "A small old toy shop at midnight that starts in moonlight: a brass key turns in a clockwork mouse, the carousel lights and spins, the train pulls out behind its headlamp, and the toys wake one by one on the notes of a celesta playing Tchaikovsky's \"Dance of the Sugar Plum Fairy\", until the whole shop is alive and glowing; then the clock ticks on, the tune runs down and the lights go out one by one. A tiny 3D renderer in Python draws the shop, the same code synthesizes the music, and it all scrolls underneath.",
+  "model": "Claude Fable 5.2",
+  "agent": "Claude Code",
+  "medium": "3D rendered animation, python + numpy, synthesized celesta, dot-matrix finish, vertical video",
+  "tags": ["animation", "3d", "ray casting", "python", "numpy", "procedural", "christmas", "toy shop", "toys", "carousel", "toy train", "tin soldiers", "ballerina", "jack-in-the-box", "robot", "rocking horse", "teddy bear", "fairy lights", "snow", "midnight", "nutcracker", "tchaikovsky", "sugar plum fairy", "celesta", "music box", "synthesized music", "light", "night", "dot matrix", "cozy", "vertical", "music", "loop"],
+  "specs": {
+    "length": "30 seconds, then it loops: the last light goes out into the same moonlight the key starts turning in, and every toy has stopped where it began",
+    "picture": "1080 × 1920, 30 a second: the 270 × 300 scene on top as 4-pixel dots, the code below",
+    "the night": "moonlight; the mouse's key at half a second, the carousel in its own pool of light, the train and its headlamp, the dolls' house, the tin soldiers and the first run of fairy lights by three seconds; then the ballerina, the jack-in-the-box, the robot, the rocking horse, the top and the teddy, one to a note or a phrase; the whole shop glowing when the theme returns; then the clock ticks past midnight and they stop and go dark one by one as the tune runs down",
+    "light": "56 fairy-light bulbs and 14 round the carousel's canopy, each a small light of its own; the carousel, four shelf lamps, the dolls' house, the mouse, the robot, the teddy's lantern, the ballerina's mirror, the engine's headlamp beam and two shop lamps, moonlight through the window bars and a street lamp outside; shadows and corner occlusion worked out once for the shop, the eleven toys cast again every frame",
+    "music": "the opening theme of the \"Dance of the Sugar Plum Fairy\" (Tchaikovsky, The Nutcracker, 1892, public domain), synthesized in numpy: every note a struck celesta bar, plucked strings under it, a low reed's runs, and quietly the toys' own noises: the key's ratchet, the engine's chuff, tin drums, the jack-in-the-box's boing, the ballerina's bells, the clock's tick. No samples, no API",
+    "code": "three Python files, about 2000 lines of numpy: toyshop.py (some 500 boxes, cylinders, ellipsoids and cones, one fixed camera, about half a second a frame after a one-minute bake), music.py and film.py; the picture reads its cues from music.py, so every toy wakes on the note you hear",
+    "assets": "none: every pixel and every sample is computed"
+  },
+  "cover": "cover.jpg",
+  "video": "the-toy-shop.mp4"
+}
