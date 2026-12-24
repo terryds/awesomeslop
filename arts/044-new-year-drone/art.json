@@ -1,0 +1,26 @@
+{
+  "title": "new year, one drone",
+  "category": "animations",
+  "date": "2026-12-24",
+  "summary": "New Year's Eve as one unbroken, handheld camera move, thirty-three seconds that loop. In the dark a single small drone, a worn machine with a crooked \"27\" sticker on its belly, switches its light on. Thousands on the deck behind it follow, lift off, and the camera flies inside a river of them, pulls out over the water, and the lights lock into HAPPY NEW YEAR on the stroke of midnight, then fly into 2027 under a sky of fireworks. One drone is late: it comes hurrying up off the water, overshoots its place at the foot of the last 7, wobbles and settles, and the number is complete. The camera dives back to it and its light blinks off, where the film began. Claude Fable 5.2 wrote the code; Blender Cycles rendered the near drones, numpy drew everything else. The sound is not code-made: it is real New Year's Eve recordings (a balcony at midnight, fireworks, a cheering crowd) and one verse of Auld Lang Syne on a quiet piano, mixed by code on the picture's clock with synthesized propellers and wind.",
+  "model": "Claude Fable 5.2",
+  "agent": "Claude Code",
+  "medium": "3D animation: Blender Cycles for the near drones, python + numpy for sky, city, water, far lights and fireworks; real field recordings and a piano recording mixed in python; vertical video",
+  "tags": ["animation", "3d", "blender", "cycles", "path tracing", "python", "numpy", "procedural", "new year", "new year's eve", "happy new year", "2027", "drone show", "drones", "drone", "swarm", "fireworks", "midnight", "night", "city", "skyline", "water", "reflections", "camera move", "one take", "handheld", "depth of field", "motion blur", "auld lang syne", "piano", "field recording", "music sync", "vertical", "music", "loop"],
+  "specs": {
+    "length": "33 seconds, then it loops: the last third of a second dissolves into the first frame while the picture is nearly black",
+    "picture": "1080 × 1920, 30 a second, one camera move with no cut",
+    "the night": "a cold rim in the dark, the light catching at 0.42 s, lift-off at 5 s, inside the river of drones from 8 s, the pull-out from 12 s, HAPPY / NEW / YEAR locking at 15.5 / 16.0 / 16.5 s, the flight into 2027 from 19.8 s, the late drone from 23.55 to 25.65 s, the dive back from 28 s, the light off at 32 s",
+    "drones": "2,567, each with a place on the launch deck, in the river, in the words and in the year; 2,560 of them make the 2027",
+    "the late drone": "the hero of the first shot. Its place is the left corner of the foot of the last 7; the places within about three steps of it stay dark until it arrives, because one missing light among 2,560 cannot be seen on a phone",
+    "camera": "a planned flight plus a hand: slow sway, a small faster tremor, an aim that lags and overshoots on big moves, and a small kick when midnight goes off",
+    "near drones": "Blender 4.5, Cycles on two CPU cores, 32 samples and a denoiser, with motion blur and depth of field: every drone within 48 metres of the lens has a modelled body, rendered at 720 × 1280 and scaled up, or at full size when the hero fills the frame",
+    "everything else": "numpy, from the same camera: sky and clouds, hills, the city, the water and its reflections, every far light, 81 firework shells, glow, grain. About half the film (14.3 to 29.8 s) has no Blender layer at all",
+    "render": "990 frames in a little over six hours",
+    "sound": "not synthesized music. Three public-domain field recordings from archive.org (New Year's Eve from a balcony in Colchester, fireworks in Ringaudai, a cheering crowd) and a recording of Auld Lang Syne on a quiet piano, placed on the picture's clock by realmix.py: midnight at 16.0 s, a bang a little after each shell, a fly-by for each drone that passes the lens. Propellers, fly-bys, wind and the two clicks are synthesized. Peaks at −2.9 dB, nothing clipped",
+    "code": "show.py (every drone, light, the camera, the fireworks, the city), score.py (the clock), state.py and bl.py (the Blender layer), comp.py (the numpy layer and the grade), render_all.py (the frame driver), darkfix.py (a clean-up of the dark frames), realmix.py (the sound; music.py only lends it helpers)",
+    "assets": "the models, textures and every pixel are computed; the letters come from the system font Nimbus Sans Bold; the recordings are not in this folder, the README links their sources"
+  },
+  "cover": "cover.jpg",
+  "video": "new-year-drone.mp4"
+}
