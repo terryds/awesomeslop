@@ -1,0 +1,24 @@
+{
+  "title": "christmas morning, evolving",
+  "category": "animations",
+  "date": "2026-12-24",
+  "summary": "One living room on Christmas morning, one locked camera, drawn four ways in thirty seconds. A single blinking character bursts into the room in coloured letters; a wave of light turns the letters into a dot matrix, a curtain of blocks turns the dots into pixel art, and one slow wave from the left turns the pixel art into a photograph: fire, fairy lights, low sun with dust in its beam, and a ginger cat that flicks its tail and, on the last note, turns its head to the window. Then it all falls back into the one character. Every stage is built from the same scene description, so things stay where they are while the way of drawing them changes. \"We Wish You a Merry Christmas\" grows with the picture, from blips to a music box to a chiptune to bells and strings. Claude Fable 5.2 wrote the code; the realistic stage is rendered by Blender Cycles from a scene that code builds.",
+  "model": "Claude Fable 5.2",
+  "agent": "Claude Code",
+  "medium": "ASCII, dot matrix, pixel art and a Blender Cycles render of one scene; python + numpy, synthesized music, vertical video",
+  "tags": ["animation", "ascii", "ascii art", "dot matrix", "pixel art", "3d", "blender", "cycles", "path tracing", "photorealistic", "python", "numpy", "procedural", "christmas", "christmas morning", "living room", "cat", "tabby", "fur", "fireplace", "fire", "christmas tree", "fairy lights", "sunbeam", "sunlight", "snow", "presents", "style transfer", "transformation", "evolution", "we wish you a merry christmas", "chiptune", "music box", "synthesized music", "music sync", "cozy", "vertical", "music", "loop"],
+  "specs": {
+    "length": "30 seconds, then it loops: the last frame is the one blinking character of the first",
+    "picture": "1080 × 1920, 30 a second: the room on top (1080 × 1200), the code below",
+    "the stages": "ASCII from 0.2 s (120 × 100 characters), dot matrix from 4.6 s (270 × 300 dots), pixel art from 8.7 s (216 × 240 pixels), the big wave from 16.6 to 19.0 s, realistic until 28.2 s, the fall back to one character by 29.7 s",
+    "one scene": "scene.py describes the room once, in metres; the three drawn stages cast rays at it in numpy and Blender builds its model from the same list, with the same camera",
+    "realistic": "Blender 4.5, Cycles on two CPU cores: one full-size master rendered as four light layers (sun, fire, fairy lights, sky), which are added up again with new strengths for every frame and developed through Blender's Filmic curve",
+    "what moves": "95 cropped renders with the same four layers: a 48-frame loop of volumetric fire, the cat's head every three degrees up to 48, three pictures of an ear twitch, 19 of the tail, seven of a breath; snow, dust, sparks and glints drawn in numpy",
+    "cat": "one lofted skin and a tapering tail, 320,000 hairs planted one by one and moved with the skin, tabby stripes drawn in the cat's own coordinates",
+    "music": "\"We Wish You a Merry Christmas\" (traditional, public domain) at 176 beats a minute, synthesized in numpy: square-wave blips, a music box, a chiptune, then bells, celesta, strings and sleigh bells. No samples, no API; peaks at −3 dB, nothing clipped",
+    "code": "nine Python files: scene.py (the room), core.py and stages.py (the three drawn stages), blend.py, layers.py and lut.py (run inside Blender: the model, the denoised light layers, the Filmic table), comp.py (adding the layers up), music.py (the sound and the clock), film.py (the reel)",
+    "assets": "none: every model, every pixel and every sample is computed"
+  },
+  "cover": "cover.jpg",
+  "video": "christmas-morning-evolving.mp4"
+}
