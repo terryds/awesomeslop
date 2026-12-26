@@ -1,0 +1,24 @@
+{
+  "title": "cat and coffee",
+  "category": "animations",
+  "date": "2026-12-25",
+  "summary": "A rainy night, a tired man, a laptop. It finally works, he is overjoyed, and the cat looks at the coffee. Eight seconds of paper cutout animation: GPT Image 2.6 drew the pieces, Claude Opus 5.6 cut them out, stood them up as flat cards in a 3D room in Blender and wrote every move in code. No video model.",
+  "model": "Claude Opus 5.6 + GPT Image 2.6",
+  "agent": "Claude Code",
+  "medium": "2.5D cutout animation: AI-drawn layers on flat cards, animated in python + blender (cycles), synthesized sound effects, vertical video",
+  "tags": ["animation", "cutout", "paper cutout", "2.5d", "parallax", "blender", "cycles", "python", "gpt image", "cartoon", "comedy", "cat", "coffee", "laptop", "desk", "rain", "night", "window", "whip pan", "squash and stretch", "cozy", "vertical", "short"],
+  "specs": {
+    "length": "8 seconds",
+    "picture": "1080 × 1920, 24 frames a second, 192 frames",
+    "the gag": "tired until 2.0 s, overjoyed, a whip to the cat at 3.4 s, three small nudges from 4.55 s, the mug goes over at 5.7 s, the splash at 6.0 s",
+    "drawings": "9 images from GPT Image 2.6: one full picture that sets the style, then the room, the desk, the body, four heads, the panic pose, three cat poses, the props and the splash, each made with the first picture as reference",
+    "image cost": "about $0.51, estimated from the token counts",
+    "movement": "poses change 12 times a second, the camera moves on all 24",
+    "drawn by code": "the rain streaks, the puddle and the splats",
+    "render": "Blender 4.5, Cycles on two CPU cores, flat unlit cards, 12 samples, 48 with motion blur in the whips",
+    "sound": "rain, whooshes, scrapes, the splash and the drips, all synthesized with ffmpeg; no music",
+    "code": "gen.py (the drawings), cut.py (cutting them out), prep.py (the puppet parts), anim.py (the scene, the acting and the camera), sfx.sh (the sound)"
+  },
+  "cover": "cover.jpg",
+  "video": "cat-and-coffee.mp4"
+}
