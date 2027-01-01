@@ -1,0 +1,27 @@
+{
+  "title": "first sunrise",
+  "category": "animations",
+  "date": "2027-01-01",
+  "summary": "A snowy mountain village in Japan, embroidered in thread on dark indigo linen, in one unbroken take of thirty and a half seconds that loops. A needle races across the bare cloth with a gold thread and the village is stitched in behind it: Fuji, farmhouses under snow, a torii, a river of wave stitches, a white cat on a wall. The windows and the fairy lights come on, the lens moves in on the pine, the cat and a small red train, then the sky is stitched again for the first sunrise of the year, a temple bell is struck and three cranes are sewn in and fly off. Then every thing is unpicked by its own thread, the cat last, and the needle is back where it began. Claude Fable 5.2 wrote the code: about 160,000 strands placed by Python and lit as raised, twisted floss by a small renderer in C; no image is loaded. The bell, the train, the wind, the wings and the chimes are real public-domain and CC0 recordings mixed by code; only the thread and needle sounds are synthesized.",
+  "model": "Claude Fable 5.2",
+  "agent": "Claude Code",
+  "medium": "procedural embroidery: every stitch placed in python + numpy and rendered as raised thread by a small C renderer; real field recordings mixed in python with synthesized thread and needle sounds; vertical video",
+  "tags": ["animation", "embroidery", "thread", "stitches", "textile", "sashiko", "linen", "python", "numpy", "c", "procedural", "rendering", "anisotropic shading", "japan", "village", "mount fuji", "torii", "train", "cat", "pine", "snow", "winter", "night", "sunrise", "hatsuhinode", "new year", "2027", "cranes", "temple bell", "field recording", "camera move", "one take", "code panel", "vertical", "loop"],
+  "specs": {
+    "length": "30.5 seconds, then it loops: the last frame is the first, the needle and its thread drawn back to where they began",
+    "picture": "1080 × 1920, 30 a second, 915 frames: the embroidery on top (1080 × 1200), the code below (1080 × 720); one take with no cut",
+    "the film": "the needle already moving at 0.0 s, the village stitched by about 1.1 s, windows from 1.9 s, the pine and its lights from 1.5 to 7.9 s, the cat from 8 to 13 s (a snow knot on its nose at 11.7 s, shaken off at 12.45 s), the train from 13 to 19.5 s, dawn from 19.8 s, the sun and the bell at 21.5 s, the cranes sewn from 22.7 s and flying until 27 s, the unpicking from 27.0 to 30.4 s",
+    "stitches": "160,614 strands laid out before the film starts (13,338 of them stray fibres, not counted); 140,608 stitches in the night village; 151,215 on the cloth at the peak, at 25.3 s, with the dawn sky, the sun and the cranes",
+    "thread": "each strand has two ends, a width, a height and a colour; the renderer draws it as a round twisted cord with tapered ends into height, colour and fibre-direction buffers at twice the size, and lights it from one side: shadows, a highlight lying across the fibres (Kajiya-Kay), and warm light from the 10 windows and 38 fairy lights on the stitches near them",
+    "cloth": "plain-weave linen computed per pixel: warp and weft of uneven thickness, each thread its own tone, dark gaps between them",
+    "camera": "20 keyed views averaged over 1.8 s, up to 2.9 times closer; a close-up is drawn again from the same strands, never enlarged",
+    "cranes": "three, each sewn in 0.8 s; one wing beat is four stitched poses joined by a smooth curve",
+    "the end": "sixteen things unpicked one after another from 27.0 s, each along its own thread: cranes, sky, sun, train, houses, bridge, torii, Fuji, forest, snow, pine, river, wall, and the cat at 29.86 s",
+    "render": "915 frames in 1,729 seconds on two CPU cores, about 1.9 s a frame",
+    "sound": "no music. Real recordings, public domain or CC0: the evening bell of Mii-dera (one stroke at 21.5 s), a train heard from a window in Tokyo, two winter nights, swans' wings standing in for the cranes, a Koshi chime, a small bronze bell, a tick. Synthesized: the thread pulls, the needle pops, the unpicking tugs and the snow pat. −16.1 LUFS, true peak −3.3 dBFS, nothing clipped",
+    "code": "about 2,500 lines of Python and 325 lines of C: stitch.py (stitch types), scene.py and village.py (the village), motion.py (the clock, the camera, everything that moves), film.py (a frame at any second), core.c and core.py (cloth, thread, light), reel.py (the picture with the code under it), mix.py (the sound), encode.sh",
+    "assets": "the picture has none: every pixel is computed, and the code panel uses the system font DejaVu Sans Mono; the recordings are not in this folder, the README links their sources"
+  },
+  "cover": "cover.jpg",
+  "video": "first-sunrise.mp4"
+}
