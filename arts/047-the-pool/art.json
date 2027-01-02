@@ -1,0 +1,26 @@
+{
+  "title": "the pool",
+  "category": "animations",
+  "date": "2027-01-02",
+  "summary": "A liminal space in one unbroken, first-person take of thirty-four seconds that loops. The lights strike row by row down a flooded hall of white tiles and arches, and the lens drifts just above the still turquoise water from room to room: a plastic garden chair standing on the water that turns a few degrees by itself, a flight of stairs that also hangs from the ceiling, a round shaft open to a white sky with a slide coming out of its wall, rings spreading with nobody there, a door two and a half times too big. Back in the hall the lights die one row at a time and the black doorway closes round the last of them. Claude Fable 5.2 wrote the code: Python builds every tile, arch and ripple in Blender, Cycles renders it, numpy turns each frame into a photograph from a cheap early-2000s camera. The sound is not code-made: real public-domain and CC0 recordings of doors, switches, a transformer, an empty swimming hall, lapping and drips, mixed by code; only the hall's echo is computed and one short ballast buzz is synthesized.",
+  "model": "Claude Fable 5.2",
+  "agent": "Claude Code",
+  "medium": "3D animation: a place modelled in python and rendered with Blender Cycles, a camera pass in numpy; real field recordings mixed in python through a computed reverb; vertical video",
+  "tags": ["animation", "3d", "blender", "cycles", "path tracing", "python", "numpy", "procedural", "liminal space", "pool", "poolrooms", "dreamcore", "tiles", "arches", "water", "reflections", "caustics", "chair", "stairs", "slide", "door", "fluorescent lights", "empty", "first person", "camera move", "one take", "digital camera", "field recording", "reverb", "code panel", "vertical", "loop"],
+  "specs": {
+    "length": "34 seconds, then it loops: it ends in the dark it began in",
+    "picture": "1080 × 1920, 30 a second, 1,020 frames: the photograph on top (1080 × 1200), the code below (1080 × 720); one take with no cut",
+    "the walk": "the lights strike at 0.10 s, the rows stepping away until 1.1 s; the chair from 7.3 to 9.3 s; the stairs from 10 to 13 s; the shaft and the slide from 14 to 18 s; the dim room and the big door from 19 to 24 s; back in the hall at 25 s; the rows die from 28.2 s, one every 0.72 s; black at 33.27 s",
+    "the place": "in metres: 15 cm tiles, a hall of eight bays of 4.5 m with a light row each, round columns, a 2.1 m door and the same door 2.5 times too big; three identical rooms in a row, only the first with the chair",
+    "the path": "28 points joined by a smooth curve, 47.5 metres in 34 seconds, about 1.4 m/s on average, the lens 1.25 m above the water with a slow sway; at the end it turns to look back down the hall and leaves backwards",
+    "the chair": "one piece of moulded white plastic gone a little yellow; it turns 16 degrees between 6.6 and 10.4 s, and each foot dents the water",
+    "water": "nine slow swells and four short ripples; rings set per frame; the net of light on the pool floor is computed (rays bent by 26 small waves, a tile of 2.7 m) because Cycles' own caustics are switched off",
+    "render": "Blender 5.2, Cycles on two CPU cores, 720 × 800 at 16 samples with the denoiser and one noise seed for the whole film, about 45 s a frame: 1,020 frames in 12 hours 50 minutes",
+    "camera pass": "numpy: scaled up to 1080 × 1200, a slow automatic exposure, haze from depth, glare with a purple fringe, soft corners and barrel distortion, a tone curve that burns the lights out, sensor noise, sharpening, a JPEG at quality 86",
+    "sound": "no music. Real recordings, public domain or CC0: door and lid thuds played slower for the switchgear, a lamp switch and relay clicks, a transformer and buzzing fluorescent lamps, an empty swimming hall, lapping, drips in a well, one splash. Computed: the hall's echo, a synthetic impulse response decaying over 3.6 s. Synthesized: only the buzz of a ballast striking. Each clunk on its row's switch time; −16.6 LUFS, the clunks held at −3.0 dB",
+    "code": "pool.py (the plan, the path, the switches, the water), kit.py and build.py (the place and its surfaces), render.py (Blender), frames.py and full_render.sh (the frame driver), comp.py and darkroom.py (the camera), reel.py (the picture with the code under it), finish.py and finish.sh (assembly and checks), mix.py and verify.py (the sound)",
+    "assets": "the picture has none: every wall, tile and ripple is built in code, and the code panel uses the system font DejaVu Sans Mono; the recordings are not in this folder, the README links their sources"
+  },
+  "cover": "cover.jpg",
+  "video": "the-pool.mp4"
+}
